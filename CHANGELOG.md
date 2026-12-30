@@ -3,6 +3,10 @@
 ## Unreleased
 
 - Added a step-by-step plan for hosting the app on AWS as a learning project, linked from the README. Nothing has been created on AWS, and GitHub Pages remains the live demo.
+- Added a dedicated Graphs page and presentation module reusing ResultsChart, with group mean bars, individual sample points, and SD error bars by default.
+- Preserved graph settings and calculated comparisons when switching between Results and Graphs; input edits invalidate both pages.
+- Kept statistical controls on Results and added a comparison table showing p-value, method, groups, statistic, degrees of freedom, and unadjusted status. No statistical calculation logic changed.
+- Added desktop/mobile browser coverage for navigation, graph defaults and settings, result preservation, and comparison invalidation.
 
 ## 2026-09-18
 
