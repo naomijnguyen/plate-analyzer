@@ -1,0 +1,18 @@
+{
+  "about": "Protects the plate analysis: calculations, ELISA curves and file reading.",
+  "suites": [
+    {
+      "name": "Analysis tests",
+      "checks": "Plate reading, statistics and ELISA curve fitting.",
+      "run": "npm test"
+    },
+    {
+      "name": "Browser tests",
+      "checks": "The page in a real browser.",
+      "run": "npm run test:browser"
+    }
+  ],
+  "gaps": [
+    "Results have not been compared with a validated lab instrument or program."
+  ]
+}
