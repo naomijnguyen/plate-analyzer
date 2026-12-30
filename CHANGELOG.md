@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Added `.nvmrc`, which records that local development uses Node 24.
 - Added a step-by-step plan for hosting the app on AWS as a learning project, linked from the README. Nothing has been created on AWS, and GitHub Pages remains the live demo.
 - Added a dedicated Graphs page and presentation module reusing ResultsChart, with group mean bars, individual sample points, and SD error bars by default.
 - Preserved graph settings and calculated comparisons when switching between Results and Graphs; input edits invalidate both pages.
