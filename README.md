@@ -40,7 +40,7 @@ npx playwright install chromium
 npm run test:browser
 ```
 
-The browser tests build and exercise the production app on desktop and phone-sized viewports. GitHub Actions checks pushes and pull requests, then deploys successful `main` builds to Pages. A separate `npm run build:portfolio` prepares assets for `/apps/plate-analyzer/` if we later self-host the app. That alternative route is not live. Hosting and embedding details are in [Architecture](docs/ARCHITECTURE.md).
+The browser tests build and exercise the production app on desktop and phone-sized viewports. GitHub Actions checks pushes and pull requests, then deploys successful `main` builds to Pages. A separate `npm run build:portfolio` prepares assets for `/apps/plate-analyzer/` if we later self-host the app. That alternative route is not live. Hosting and embedding details are in [Architecture](docs/ARCHITECTURE.md). A planned AWS version is described step by step in the [AWS practice plan](docs/AWS-PLAN.md).
 
 ## Decisions worth a look
 
