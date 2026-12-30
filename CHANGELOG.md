@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+- Added a step-by-step plan for hosting the app on AWS as a learning project, linked from the README. Nothing has been created on AWS, and GitHub Pages remains the live demo.
+
+## 2026-09-18
+
+- Clarified the tech stack and AI collaboration notes in the README.
+
 ## 1.2.0 - 2026-09-12
 
 Prepared for the first curated public source release, building on the workflow of the 1.1.0 prototype.
